@@ -1,0 +1,71 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Lean Canvas (machine-readable, rerun-friendly)",
+  "type": "object",
+  "required": ["subject", "version", "blocks", "riskiest_assumption", "validation"],
+  "properties": {
+    "subject": { "type": "string", "description": "谁的/什么生意" },
+    "business_stage": { "type": "string", "enum": ["idea", "building", "selling", "scaling"] },
+    "version": { "type": "integer", "description": "第几版，rerun 时 +1" },
+    "as_of": { "type": "string", "description": "时间戳/日期，由调用方传入，不在脚本里现取" },
+    "one_liner": { "type": "string" },
+    "blocks": {
+      "type": "object",
+      "description": "9 格，每格带内嵌假设 + 证据 + 置信度",
+      "required": ["customer_segments", "problem", "uvp", "solution", "channels", "revenue", "cost", "key_metrics", "unfair_advantage"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["content", "embedded_assumption", "confidence"],
+        "properties": {
+          "content": { "type": "string" },
+          "embedded_assumption": { "type": "string", "description": "这一格其实在赌的那件事" },
+          "evidence": { "type": "string", "description": "原话/事件/数据，没有就留空" },
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"], "description": "high=真金白银验证过, medium=有个别事例, low=纯设想" }
+        }
+      }
+    },
+    "riskiest_assumption": {
+      "type": "object",
+      "description": "本轮最该先验的一个假设（杀伤力高 且 不确定性高）",
+      "required": ["statement", "from_block", "impact", "uncertainty"],
+      "properties": {
+        "statement": { "type": "string" },
+        "from_block": { "type": "string" },
+        "impact": { "type": "string", "enum": ["high", "medium", "low"] },
+        "uncertainty": { "type": "string", "enum": ["high", "medium", "low"] },
+        "why": { "type": "string" }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "description": "针对关键假设的最低成本验证",
+      "required": ["experiment", "pass_line"],
+      "properties": {
+        "experiment": { "type": "string", "description": "最小成本的实验，先验需求别先建产品" },
+        "pass_line": { "type": "string", "description": "多少数才算假设成立" },
+        "cost": { "type": "string" },
+        "timebox": { "type": "string" },
+        "result": { "type": "string", "enum": ["pending", "validated", "invalidated", "inconclusive"] },
+        "next_step": { "type": "string" }
+      }
+    },
+    "rerun_log": {
+      "type": "array",
+      "description": "每次重跑留痕：变了什么、上轮结论、新关键假设",
+      "items": {
+        "type": "object",
+        "properties": {
+          "as_of": { "type": "string" },
+          "changed": { "type": "string" },
+          "prev_assumption_result": { "type": "string", "enum": ["validated", "invalidated", "inconclusive", "not_tested"] },
+          "new_riskiest_assumption": { "type": "string" }
+        }
+      }
+    },
+    "todo_unverified": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "低置信、待验证项，别当事实用"
+    }
+  }
+}
