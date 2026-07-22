@@ -49,6 +49,10 @@ lean-canvas-coach/
 - **精益画布 Lean Canvas** — Ash Maurya 在商业模式画布基础上，为创业者改造（把关键伙伴/关键活动/关键资源/客户关系四格换成 问题/方案/关键指标/门槛优势）。
 - 本 skill 是这套方法论的一个教练化、可重跑的实现，非官方，向两位致敬。
 
+## Changelog / 更新日志
+
+每次迭代记录在 [`CHANGELOG.md`](./CHANGELOG.md)。当前版本 **v1.1.0**（加入「教练补位」，从纯访谈升级为共创）。
+
 ## License
 
 MIT
