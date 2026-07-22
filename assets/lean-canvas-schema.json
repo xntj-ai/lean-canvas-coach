@@ -20,7 +20,8 @@
           "content": { "type": "string" },
           "embedded_assumption": { "type": "string", "description": "这一格其实在赌的那件事" },
           "evidence": { "type": "string", "description": "原话/事件/数据，没有就留空" },
-          "confidence": { "type": "string", "enum": ["high", "medium", "low"], "description": "high=真金白银验证过, medium=有个别事例, low=纯设想" }
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"], "description": "high=真金白银验证过, medium=有个别事例, low=纯设想" },
+          "coach_input": { "type": "string", "description": "教练补位产出：起草的候选/查到的线索/质疑要点，一律待老板确认，不是事实（默认低置信）" }
         }
       }
     },

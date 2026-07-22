@@ -1,8 +1,8 @@
 # Lean Canvas Coach · 精益画布教练
 
-> A Claude Code **skill** that coaches a founder through a Lean Canvas the way a real coach would — one question at a time — then pins down the single **riskiest assumption** and designs the **cheapest possible experiment** to validate it before betting the farm. Re-runnable monthly, so your canvas stays a living instrument instead of a drawer-locked document.
+> A Claude Code **skill** that coaches a founder through a Lean Canvas the way a real coach would — one question at a time, but **doing its own homework on every answer**: it researches what you claim, drafts sharper candidates, steelmans then challenges, and catches where you've misused the framework. Then it pins down the single **riskiest assumption** and designs the **cheapest possible experiment** to validate it before betting the farm. Re-runnable monthly, so your canvas stays a living instrument instead of a drawer-locked document.
 >
-> 一个 Claude Code **skill**：像真教练一样一问一答带你走完精益画布，揪出那个最要命的**关键假设**，再帮你设计一个**最低成本的验证**去先验它，而不是拿全部身家去赌。支持每月**重跑**，让画布是活的，而不是填完锁进抽屉。
+> 一个 Claude Code **skill**：像真教练一样一问一答带你走完精益画布——但**每一格你答完，它都会做功课**：调研核实你说的、起草更利的候选、先立后破地质疑、点破你框架用拧的地方，跟你共创而不是把画布全压给你。再揪出那个最要命的**关键假设**，帮你设计一个**最低成本的验证**去先验它，而不是拿全部身家去赌。支持每月**重跑**，让画布是活的，而不是填完锁进抽屉。
 
 ---
 
@@ -14,7 +14,7 @@ Most "AI celebrity advisor" products are role-play plus emotional comfort; they 
 
 ## What it does / 它做什么
 
-1. **教练式提问**：不甩空表让你自己填，一个问题接一个问题地问，逼出事例而非口号。
+1. **一问一答 + 教练补位**：不甩空表让你自己填。每一格你答完，教练还**补一手**——调研核实、起草更利的候选、先立后破地质疑、点破你框架用拧了——跟你共创。所有它补的内容一律标"待你确认"，绝不冒充成已验证的事实。
 2. **九格按确定性填**：客户 → 问题 → 独特价值 → 方案 → 渠道 → 收入 → 成本 → 关键指标 → 门槛优势。
 3. **揪出关键假设**：按"杀伤力 × 不确定性"锁定那个一错就致命、又最没谱的假设。
 4. **最低成本验证**：先验需求别先建产品——落地页 / demo 视频 / 预售 / 种子用户，每个都定"通过线"。
